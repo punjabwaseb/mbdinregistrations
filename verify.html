@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Verify Registration | PUNJAB WASAIB</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="/assets/logo.png" alt="PUNJAB WASAIB logo">
+      <div><strong>PUNJAB WASAIB</strong><span>Registration verification</span></div>
+    </div>
+  </header>
+
+  <main class="container narrow">
+    <section class="card verify-card">
+      <div id="loading" class="muted">Checking registration…</div>
+
+      <div id="result" hidden>
+        <div id="statusBadge" class="badge-big"></div>
+        <img id="verifyPhoto" class="verify-photo" alt="Registered photograph">
+        <dl class="facts">
+          <dt>Registration number</dt><dd id="vSerial"></dd>
+          <dt>Name</dt><dd id="vName"></dd>
+          <dt>Registered on</dt><dd id="vDate"></dd>
+        </dl>
+        <p class="muted small">This page confirms whether the registration is recorded in our system. Contact the organisers if anything looks incorrect.</p>
+      </div>
+
+      <div id="notFound" hidden>
+        <div class="badge-big bad">Not verified</div>
+        <p>We could not find a registration matching this QR code. Please check the code or contact the organisers.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="/js/verify.js"></script>
+</body>
+</html>

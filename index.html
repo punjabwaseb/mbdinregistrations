@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Registration | PUNJAB WASEB – Lohri Mela 2027</title>
+  <meta name="description" content="Register for PUNJAB WASEB – Lohri Mela 2027 and get your official digital pass.">
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="/assets/logo.png" alt="PUNJAB WASEB logo">
+      <div><strong>PUNJAB WASEB</strong><span>Lohri Mela 2027 · Sufi City, Mandi Bahauddin</span></div>
+    </div>
+    <nav class="nav"><a href="/" class="active">Registration</a><a href="/admin">Admin</a></nav>
+  </header>
+
+  <main class="container">
+    <div id="registerPage">
+      <section class="hero">
+        <p class="eyebrow">Digital Sufi Lohri 2027</p>
+        <h1>Apna official digital pass banayein</h1>
+        <p>22 January 2027 · Friday · 2:30 PM – 9:00 PM · Sufi City, Mandi Bahauddin</p>
+      </section>
+
+      <div id="registerView">
+        <form id="regForm" novalidate>
+          <div id="entries"></div>
+          <div class="entry-actions">
+            <button id="addBtn" class="btn" type="button">+ Ek aur shakhs add karein</button>
+          </div>
+          <label class="consent"><input type="checkbox" id="consent"><span>Main tasdeeq karta hoon ke upar di gayi maloomat sahi hai aur in logon ke naam aur photo ko event pass aur verification ke liye istemal kiya ja sakta hai.</span></label>
+          <div id="formError" class="alert" role="alert" hidden></div>
+          <button id="submitBtn" class="btn btn-primary btn-block" type="submit">Passes banayein</button>
+        </form>
+      </div>
+
+      <section id="results" hidden>
+        <div class="results-head">
+          <h2>Aap ke pass tayyar hain</h2>
+          <button id="againBtn" class="btn btn-ghost-dark" type="button">Naye log register karein</button>
+        </div>
+        <div id="resultList"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">© PUNJAB WASEB · Lohri Mela 2027</footer>
+  <script src="/js/register.js"></script>
+</body>
+</html>

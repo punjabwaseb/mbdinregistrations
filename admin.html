@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Admin | PUNJAB WASAIB</title>
+  <link rel="icon" href="/assets/logo.png">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">
+      <img src="/assets/logo.png" alt="PUNJAB WASAIB logo">
+      <div><strong>ADMIN</strong><span>Registration dashboard</span></div>
+    </div>
+    <div id="navActions" hidden>
+      <button id="logoutBtn" class="btn btn-ghost" type="button">Log out</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="loginView" class="card login-card" hidden>
+      <h1>Admin login</h1>
+      <form id="loginForm">
+        <div class="field">
+          <label for="username">Username</label>
+          <input id="username" autocomplete="username" required>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" autocomplete="current-password" required>
+        </div>
+        <div id="loginError" class="alert" role="alert" hidden></div>
+        <button class="btn btn-primary btn-block" type="submit">Log in</button>
+      </form>
+    </section>
+
+    <section id="dashView" hidden>
+      <div class="stats">
+        <div class="stat"><span>Total registrations</span><strong id="statTotal">0</strong></div>
+        <div class="stat"><span>Active passes</span><strong id="statActive">0</strong></div>
+        <div class="stat"><span>Revoked</span><strong id="statRevoked">0</strong></div>
+        <div class="stat"><span>Today</span><strong id="statToday">0</strong></div>
+      </div>
+
+      <section class="card">
+        <div class="toolbar">
+          <input id="search" type="search" placeholder="Search by name, phone number, city or PW-number">
+          <button id="exportBtn" class="btn btn-primary" type="button">Export to Excel</button>
+        </div>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Serial</th><th>Name</th><th>Mobile</th><th>City</th><th>Status</th><th>Registered (UTC)</th><th></th>
+              </tr>
+            </thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="pager">
+          <button id="prevBtn" class="btn btn-small" type="button">Previous</button>
+          <span id="pageInfo" class="muted small"></span>
+          <button id="nextBtn" class="btn btn-small" type="button">Next</button>
+        </div>
+      </section>
+
+      <section class="card scanner">
+        <h2>Verify a pass</h2>
+        <p class="muted">Scan the QR code with the camera, or paste the verification link or the PW-number.</p>
+        <div class="toolbar">
+          <input id="verifyInput" placeholder="PW-0001 or verification link" autocomplete="off">
+          <button id="verifyBtn" class="btn btn-primary" type="button">Verify</button>
+          <button id="camBtn" class="btn" type="button">Scan with camera</button>
+        </div>
+        <video id="cam" playsinline muted hidden></video>
+        <div id="verifyResult"></div>
+      </section>
+    </section>
+  </main>
+
+  <dialog id="detailDialog">
+    <div id="detailBody"></div>
+    <div class="dialog-foot"><button id="closeDialog" class="btn" type="button">Close</button></div>
+  </dialog>
+
+  <script src="/js/admin.js"></script>
+</body>
+</html>
